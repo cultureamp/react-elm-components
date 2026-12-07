@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.18.4/.schema/devbox.schema.json",
+  "packages": [
+    "nodejs@24",
+    "yarn@1.22.22"
+  ],
+  "shell": {
+    "scripts": {
+      "verify": [
+        "yarn install --frozen-lockfile --ignore-engines",
+        "node -e \"require('./index.js')\""
+      ]
+    }
+  }
+}
