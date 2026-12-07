@@ -43,54 +43,6 @@
           "store_path": "/nix/store/b71pp6v8i9v6cjv6d3qnhbsb29p73bcz-nodejs-24.22.3"
         }
       }
-    },
-    "yarn@1.22.22": {
-      "last_modified": "2026-12-01T11:01:33Z",
-      "resolved": "github:NixOS/nixpkgs/0239e8531fa85b5e6c75eb4bac462c20a9aae230#yarn",
-      "source": "devbox-search",
-      "version": "1.22.22",
-      "systems": {
-        "aarch64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/0fvxx1fsv63x18gjmd4x7qxnh332fzzl-yarn-1.22.22",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/0fvxx1fsv63x18gjmd4x7qxnh332fzzl-yarn-1.22.22"
-        },
-        "aarch64-linux": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/fqcjk99dzwj9dn38grc415yvy5p0ah21-yarn-1.22.22",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/fqcjk99dzwj9dn38grc415yvy5p0ah21-yarn-1.22.22"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/ypqd29hkv7w6gdsaix8r186w2syvirn9-yarn-1.22.22",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/ypqd29hkv7w6gdsaix8r186w2syvirn9-yarn-1.22.22"
-        },
-        "x86_64-linux": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/1js9xdh1ijiwgdyp27nf0yi9pkj7abpr-yarn-1.22.22",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/1js9xdh1ijiwgdyp27nf0yi9pkj7abpr-yarn-1.22.22"
-        }
-      }
     }
   }
 }
