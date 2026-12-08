@@ -1,7 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "make": "./node_modules/.bin/webpack -d",
+    "make": "./node_modules/.bin/webpack -d --bail",
     "serve": "npm run make && ./node_modules/http-server/bin/http-server -o -c-1"
   },
   "dependencies": {
@@ -25,6 +25,7 @@
     "webpack": "^1.13.1",
     "webpack-dev-server": "^1.14.1"
   },
+  "packageManager": "yarn@1.22.22",
   "resolutions": {
     "elm": "0.19.3-0"
   }

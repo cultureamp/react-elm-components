@@ -5,7 +5,7 @@ This example displays a simple clock and is based on the time example in the Elm
 
   - [`index.jsx`](index.jsx) &mdash; This React code renders some JSX and the Elm component.
 
-  - [`Time.elm`](Time.elm) &mdash; This Elm code renders a digital clock.
+  - [`Main.elm`](Main.elm) &mdash; This Elm code renders a digital clock.
 
 The rest of the files are to get Elm and JSX and everything working together. You may want to reuse some details of this configuration in your own projects.
 
@@ -21,7 +21,7 @@ npm install
 npm run serve
 ```
 
-After downloading a bunch of stuff, this should compile `index.jsx` and `Time.elm` into `build/bundle.js`. Assuming that all succeeds, it should open `index.html` in your browser automatically.
+After downloading a bunch of stuff, this should compile `index.jsx` and `Main.elm` into `build/bundle.js`. Assuming that all succeeds, it should open `index.html` in your browser automatically.
 
 
 ## Alternate Build Instructions
