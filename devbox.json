@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.18.4/.schema/devbox.schema.json",
+  "packages": [
+    "nodejs@24"
+  ],
+  "env": {
+    "DEVBOX_COREPACK_ENABLED": "true"
+  },
+  "shell": {
+    "scripts": {
+      "setup": [
+        "yarn install --frozen-lockfile --ignore-engines",
+        "yarn --cwd example-elm0.19 install --frozen-lockfile"
+      ],
+      "verify": [
+        "node -e \"require('./index.js')\"",
+        "yarn --cwd example-elm0.19 make"
+      ]
+    }
+  }
+}
