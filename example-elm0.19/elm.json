@@ -1,7 +1,9 @@
 {
     "type": "application",
-    "source-directories": ["."],
-    "elm-version": "0.19.1",
+    "source-directories": [
+        "."
+    ],
+    "elm-version": "0.19.3",
     "dependencies": {
         "direct": {
             "elm/browser": "1.0.1",
