@@ -27,6 +27,7 @@
   },
   "packageManager": "yarn@1.22.22",
   "resolutions": {
-    "elm": "0.19.3-0"
+    "elm": "0.19.3-0",
+    "json5": "^1.0.2"
   }
 }
